@@ -10,7 +10,7 @@
 <div align="center">
 
 ![Java 25+](https://img.shields.io/badge/Java-25+-blue.svg)
-![Minecraft](https://img.shields.io/badge/Minecraft-26.4-blue.svg)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.4.1-blue.svg)
 ![Fabric](https://img.shields.io/badge/Loader-Fabric-blue.svg)
 ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
@@ -59,10 +59,10 @@
 
 Мод работает на **Fabric** и **NeoForge**. Fabric API и другие библиотеки не требуются.
 
-1. Установите [Fabric Loader](https://fabricmc.net/use/) (0.20.1 или новее) или [NeoForge](https://neoforged.net/) для Minecraft **26.4**.
+1. Установите [Fabric Loader](https://fabricmc.net/use/) (0.20.1 или новее) или [NeoForge](https://neoforged.net/) для Minecraft **26.4.1**.
 2. Положите в папку `mods` один JAR под свой загрузчик:
-   - `BeezzKeys-Fabric-26.4-v1.0.0.jar` — для Fabric;
-   - `BeezzKeys-NeoForge-26.4-v1.0.0.jar` — для NeoForge.
+   - `BeezzKeys-Fabric-26.4.1-v1.0.0.jar` — для Fabric;
+   - `BeezzKeys-NeoForge-26.4.1-v1.0.0.jar` — для NeoForge.
 3. Откройте **Настройки → Управление → Клавиши**.
 
 Мод нужен только на клиенте, ставить его на сервер не надо. Он работает на любом сервере и в одиночной игре.
@@ -105,8 +105,8 @@
 
 Команда собирает сразу два файла в `build/libs/`:
 
-- `BeezzKeys-Fabric-26.4-v1.0.0.jar`
-- `BeezzKeys-NeoForge-26.4-v1.0.0.jar`
+- `BeezzKeys-Fabric-26.4.1-v1.0.0.jar`
+- `BeezzKeys-NeoForge-26.4.1-v1.0.0.jar`
 
 Игровые тесты со скриншотами запускаются командой `./gradlew runClientGameTest`, скриншоты сохраняются в `build/run/clientGameTest/screenshots/`. Fabric API нужен только для этих тестов, сам мод без него работает.
 
