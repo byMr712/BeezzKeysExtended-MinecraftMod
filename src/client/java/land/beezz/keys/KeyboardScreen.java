@@ -465,8 +465,9 @@ public final class KeyboardScreen extends Screen {
     // ---- drawing ----
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g, int mx, int my, float partialTick) {
-        super.extractRenderState(g, mx, my, partialTick);
+    public void extractRenderState(GuiGraphicsExtractor g) {
+        super.extractRenderState(g);
+        int mx = g.mouseX(), my = g.mouseY();
         g.centeredText(font, title, width / 2, 11, WHITE);
         boolean free = menu == null && !dragging;
 

@@ -85,8 +85,8 @@ final class PresetsScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g, int mx, int my, float partialTick) {
-        super.extractRenderState(g, mx, my, partialTick);
+    public void extractRenderState(GuiGraphicsExtractor g) {
+        super.extractRenderState(g);
         g.centeredText(font, title, width / 2, 12, 0xFFFFFFFF);
         Component line = message != null ? message
                 : Config.presetNames().isEmpty() ? Component.translatable("beezzkeys.presets.empty")

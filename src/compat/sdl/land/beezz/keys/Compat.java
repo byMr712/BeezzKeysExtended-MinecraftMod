@@ -31,6 +31,6 @@ final class Compat {
 
     /** The vanilla button click, also used for the keyboard's own hits. */
     static void click(Minecraft mc) {
-        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F, 0.25F));
     }
 }

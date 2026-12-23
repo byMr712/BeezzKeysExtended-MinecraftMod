@@ -86,8 +86,8 @@ final class CommandScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g, int mx, int my, float partialTick) {
-        super.extractRenderState(g, mx, my, partialTick);
+    public void extractRenderState(GuiGraphicsExtractor g) {
+        super.extractRenderState(g);
         int cx = width / 2, y = height / 2 - 40;
         g.centeredText(font, title, cx, y - 34, 0xFFFFFFFF);
         g.centeredText(font, Component.literal(Config.modsText(mods) + keyLabel), cx, y - 18, 0xFFFFD84A);
